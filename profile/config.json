@@ -1,0 +1,52 @@
+{
+  "username": "minhzu16",
+  "displayName": "MINH",
+  "role": "Full-Stack Developer",
+  "tagline": "Java, TypeScript and Flutter",
+  "location": "",
+  "about": [
+    { "date": "2026-11-25", "message": "feat(exam): online exams with server-side timing and autosave" },
+    { "date": "2026-11-16", "message": "feat(booking): seat reservations that hold up under concurrent load" },
+    { "date": "2026-11-11", "message": "feat(game): interactive history visual novel, live on the web" },
+    { "date": "2026-10-09", "message": "feat(commerce): multi-vendor marketplace on Spring Cloud microservices" },
+    { "date": "2026-09-27", "message": "feat(analytics): URL shortener with real-time click analytics" }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "NestJS", "icon": "nestjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Angular", "icon": "angular" },
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "RabbitMQ", "icon": "rabbitmq" },
+    { "name": "ClickHouse", "icon": "clickhouse" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Actions", "icon": "githubactions" }
+  ],
+  "projects": [
+    { "name": "NexMart", "url": "https://github.com/minhzu16/NexMart", "description": "Multi-vendor e-commerce and B2B platform with saga-based checkout.", "language": "Java", "tags": ["Spring Cloud", "RabbitMQ", "Angular"] },
+    { "name": "OESP", "url": "https://github.com/minhzu16/OESP", "description": "Online exam platform with autosave, offline recovery and auto-grading.", "language": "TypeScript", "tags": ["NestJS", "Prisma", "React"] },
+    { "name": "SeatLock", "url": "https://github.com/minhzu16/Event-Registration-Seat-Booking-Platform", "description": "Event booking with layered locking and signed QR tickets.", "language": "TypeScript", "tags": ["PostgreSQL", "SSE", "Vitest"] },
+    { "name": "QuickPulse", "url": "https://github.com/minhzu16/quickpulse", "description": "URL shortener that streams clicks into columnar analytics.", "language": "Java", "tags": ["Kafka", "Redis", "ClickHouse"] }
+  ],
+  "links": [
+    { "label": "Repositories", "url": "https://github.com/minhzu16?tab=repositories", "icon": "github" },
+    { "label": "Live demo", "url": "https://hanh-trinh-do.vercel.app", "icon": "vercel" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/v%C5%A9-tu%E1%BA%A5n-minh-845589371/", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:vutuanminhh05@gmail.com", "icon": "gmail" }
+  ],
+  "languages": {
+    "repos": ["NexMart", "OESP", "Event-Registration-Seat-Booking-Platform", "quickpulse", "IWMS", "pj3", "ATS", "JP-AT", "JobLadder", "Hanh_Trinh_Do", "FUSchool"],
+    "excludePaths": [".agents/", ".claude/", "node_modules/", "/static/", "/dist/", "/build/", "/generated/", ".min."]
+  },
+  "theme": {
+    "light": { "bg": "#F7FCFA", "border": "#CFE6DC", "text": "#0C1F18", "sub": "#54705F", "ink": "#1B7A5D", "ramp": ["#E3F0EA", "#B9E8D6", "#84D9BA", "#35A981", "#0F5A43"] },
+    "dark": { "bg": "#0A1411", "border": "#1B3029", "text": "#EEFAF5", "sub": "#8FAEA2", "ink": "#84D9BA", "ramp": ["#14241E", "#1F4D3D", "#3A8F72", "#84D9BA", "#C4F5E2"] }
+  }
+}
